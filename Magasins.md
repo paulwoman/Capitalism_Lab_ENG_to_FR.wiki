@@ -2,7 +2,7 @@ Voici la liste des magasins et leurs traductions à utiliser:
 * General Store -> 
 * Department Store ->
 * Supermarket -> 
-* Convenience Store -> 
+* Convenience Store -> Epicierie
 * Discount Megastore -> 
 * Drug Store -> Pharmacie (pas évident car on vend des shampoings dedans???)
 * Apparel Store -> Magasin de vêtements
