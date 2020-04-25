@@ -13,7 +13,7 @@ Voici la liste des magasins et leurs traductions à utiliser:
 * Leather Store -> Maroquinerie
 * Computer Store -> Magasin d'informatique
 * Cosmetic Store -> Parfumerie
-* Furniture Store -> Magasins de meubles
+* Furniture Store -> Magasin de meubles
 * Sports Store -> Magasin de sport
 * Toy Store -> Magasin de jouets 
 
