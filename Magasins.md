@@ -4,7 +4,7 @@ Voici la liste des magasins et leurs traductions à utiliser:
 * Supermarket -> Supermarché
 * Convenience Store -> Épicerie
 * Discount Megastore -> Centre commercial
-* Drug Store -> Pharmacie (pas évident car on vend des shampoings dedans???)
+* Drug Store -> Parapharmacie
 * Apparel Store -> Magasin de vêtements
 * Automobile Outlet -> Concessionnaire
 * Electronics Store -> Magasin d'électroménager
