@@ -16,4 +16,5 @@ Voici la liste des magasins et leurs traductions à utiliser:
 * Furniture Store -> 
 * Sports Store -> Magasin de sport
 * Toy Store -> Magasin de jouets 
+
 ![Magasins](https://i.ibb.co/DtSjb6z/magasin.png)
