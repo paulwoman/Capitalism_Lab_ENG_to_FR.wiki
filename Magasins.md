@@ -7,7 +7,7 @@ Voici la liste des magasins et leurs traductions à utiliser:
 * Drug Store -> 
 * Apparel Store -> 
 * Automobile Outlet -> 
-* Electronics Store -> 
+* Electronics Store -> Magasin d'électroménager
 * Footwear Store -> Magasin de chaussures
 * Jewelry and Watch Store -> Bijouterie
 * Leather Store -> Maroquinerie
