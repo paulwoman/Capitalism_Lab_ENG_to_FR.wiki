@@ -1,9 +1,9 @@
 Voici la liste des magasins et leurs traductions à utiliser:
 * General Store -> Supérette
 * Department Store -> Grand magasin
-* Supermarket -> 
+* Supermarket -> Supermarché
 * Convenience Store -> Épicerie
-* Discount Megastore -> 
+* Discount Megastore -> Centre commercial
 * Drug Store -> Pharmacie (pas évident car on vend des shampoings dedans???)
 * Apparel Store -> Magasin de vêtements
 * Automobile Outlet -> Concessionnaire
