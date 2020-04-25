@@ -1,6 +1,6 @@
 Voici la liste des magasins et leurs traductions à utiliser:
 * General Store -> 
-* Department Store ->
+* Department Store -> Grand magasin
 * Supermarket -> 
 * Convenience Store -> Epicierie
 * Discount Megastore -> 
