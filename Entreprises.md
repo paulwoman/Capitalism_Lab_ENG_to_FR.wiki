@@ -1,2 +1,3 @@
-* Corporation ->
+* Corporation -> 
 * Firms -> 
+* Subsidiary Compagny -> Filiale
