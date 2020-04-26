@@ -1,0 +1,1 @@
+* cash -> trésorerie _(est dans le glossaire)_
