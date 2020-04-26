@@ -9,7 +9,7 @@ Voici la liste des magasins et leurs traductions à utiliser:
 * Automobile Outlet -> Concessionnaire _(présent dans glossaire)_
 * Electronics Store -> Magasin d'électroménager _(présent dans glossaire)_
 * Footwear Store -> Magasin de chaussures _(présent dans glossaire)_
-* Jewelry and Watch Store -> Bijouterie _(présent dans glossaire)_
+* Jewelry and Watch Shop -> Bijouterie _(présent dans glossaire)_
 * Leather Store -> Maroquinerie _(présent dans glossaire)_
 * Computer Store -> Magasin d'informatique _(présent dans glossaire)_
 * Cosmetic Store -> Parfumerie _(présent dans glossaire)_
