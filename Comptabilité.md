@@ -1,3 +1,3 @@
 * cash -> trésorerie _(est dans le glossaire)_
-* revenue -> revenue _(est dans le glossaire)_
-* profit -> profit _(est dans le glossaire)_
+* revenue -> recette _(est dans le glossaire)_
+* profit -> bénéfice _(est dans le glossaire)_
