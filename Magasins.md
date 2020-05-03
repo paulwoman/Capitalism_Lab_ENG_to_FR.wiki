@@ -1,5 +1,5 @@
 Voici la liste des magasins et leurs traductions à utiliser:
-* General Store -> Supérette _(présent dans glossaire)_
+* Hypermarché -> Supérette _(présent dans glossaire)_
 * Department Store -> Grand magasin _(présent dans glossaire)_
 * Supermarket -> Supermarché _(présent dans glossaire)_
 * Convenience Store -> Épicerie _(présent dans glossaire)_
